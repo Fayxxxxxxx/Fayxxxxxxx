@@ -1,5 +1,3 @@
-<img src="assets/jufe-vr-acm-logo.png" alt="江西财经大学 VR 学院 ACM 实验室" width="340">
-
 ### 你好，我是 Fayx 👋
 
 软件工程在读，平时写点 Android、前端和算法题相关的小东西。
@@ -18,3 +16,9 @@ Java · C++ · TypeScript · Vue 3 · Android · Accessibility
 **反馈**
 
 有问题优先在对应仓库提 Issue；想自己改直接 fork 就行。
+
+---
+
+<p align="center">
+  <img src="assets/jufe-vr-acm-logo.png" alt="江西财经大学 VR 学院 ACM 实验室" width="220">
+</p>
