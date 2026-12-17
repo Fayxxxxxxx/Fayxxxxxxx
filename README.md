@@ -2,6 +2,10 @@
 
 软件工程在读，平时写点 Android、前端和算法题相关的小东西。
 
+<p align="center">
+  <img src="assets/jufe-vr-acm-logo.png" alt="江西财经大学 VR 学院 ACM 实验室" width="220">
+</p>
+
 **项目**
 
 - [CampusPocket](https://github.com/Fayxxxxxxx/CampusPocket) — U校园口语训练的无障碍自动化工具（Android / Java，MIT）。起因是自己刷不完口语任务（）
@@ -19,6 +23,3 @@ Java · C++ · TypeScript · Vue 3 · Android · Accessibility
 
 ---
 
-<p align="center">
-  <img src="assets/jufe-vr-acm-logo.png" alt="江西财经大学 VR 学院 ACM 实验室" width="220">
-</p>
